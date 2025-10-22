@@ -1,0 +1,23 @@
+.container{
+    background-color: rgb(231, 226, 226);
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,50px) ;
+    gap: 5px;
+    border: 2px solid black;
+    padding: 5px;
+    width: 800px;
+}
+.item{
+    background-color: blue;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 5px;
+}
+.item5{
+     grid-column: 1/3;  /*span 2 */
+}
